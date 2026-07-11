@@ -1,0 +1,397 @@
+@import url('https://fonts.googleapis.com/css2?family=Recursive:wght@300..1000&display=swap');
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+font-family: "Recursive", sans-serif;
+}
+
+body{
+   background-size: cover;
+   background: #222831;
+background-image: url(stars1.png)}
+
+header{
+background-color: white;
+width: 100%;
+position: fixed;
+z-index: 999;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px 200px;
+}
+.logo{
+    text-decoration: none;
+    color: darkslategray;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.8em;
+}
+
+
+.navigation a{
+color: darkslategray;
+text-decoration: none;
+font-size: 1.1lem;
+font-weight: 700;
+font-size: 1em;
+padding-left: 30px;
+
+}
+
+
+.navigation a:hover{
+color: #4e9eff;}
+
+section{
+    padding: 100px 200px;
+}
+.main{ 
+    width: 100%;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #222831;
+    background-image: url("stars1.png"); 
+
+    
+
+}
+.main h2{
+color: white;    font-size: 1.4em;
+    font-weight: 500;
+    
+}
+
+.main h1{
+    display: inline-block;
+    margin-top: 10px;
+    color: #4e9eff;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.hirme{
+background-color: #3a6cf4;
+color: white;
+border-radius: 24px;
+text-decoration: none;
+padding: 0.5rem 1.5rem;
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 5);
+display: inline-block;
+letter-spacing: 1px;
+border-radius: 15;
+margin-bottom: 40;
+transition: 1s ease;
+margin-left: 10px;
+margin-right:5rem ;
+}
+.hirme:hover{
+    background-color: #0a49f6;
+transform: scale(1.1);
+}
+.cv{
+background-color:#3a6cf4;
+color: white;
+border-radius: 22px;
+text-decoration: none;
+padding: 0.5rem 1.5rem;
+text-shadow: 0px 4px 4px rgba(0, 0, 0, 5);
+display: inline-block;
+letter-spacing: 1px;
+border-radius: 15;
+transition: 1s ease;
+margin-top: -1rem;
+margin-bottom: 1rem;
+margin-right: 3rem;
+size: 0.9rem;
+margin-left: 2rem;
+position: absolute;
+}
+.cv:hover{
+    background-color: #0a49f6;
+    
+    transform: scale(0.9);
+}
+
+.aboutme{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 5rem auto;
+max-width: 1200px;
+gap: 10rem;
+ margin-top: 100rem;
+ min-height: auto;
+margin-left: 15rem;
+
+}
+.text{
+    display: flex;
+    flex-direction: column;
+}
+
+   
+
+
+.aboutmebar{
+    text-align: justify;
+
+    color:whitesmoke;
+    align-items: top;
+}
+.texttitle{
+    display:flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 2rem;
+}
+.contactcontaner{
+    display: flex;
+    align-items: left;
+    justify-content: space-around;
+    gap: 2rem;
+    margin: 2rem;
+    max-width: 1200px;
+   margin-top: 80rem;
+   position: absolute;
+   
+  
+
+}
+.contanertitle{
+display: flex;
+align-items: left;
+justify-content: left;
+gap: 5px;
+margin-bottom: 10px;
+font-size: 2rem;
+}
+.phone{
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    margin-right: 5rem;
+    gap:rem;
+    position: absolute;
+    margin-top: 10rem;
+    margin-bottom: 10;
+    margin-right: 28rem;
+    
+}
+.email{
+        display: flex;
+    align-items: left;
+    justify-content: left;
+    margin-right: 5rem;
+    gap: 30rem;
+    margin-top: 10rem;
+    max-height: 50rem;
+    margin-bottom: 10;
+    margin-left: 10-rem;
+    position: absolute;
+}
+
+h3{
+color: white;
+text-decoration: none;
+}
+
+.phone h3{
+        color:white;
+    text-decoration: none;
+}
+h6{
+    color: white;
+    font-size: 6rem;
+}
+h5{
+     color: #4e9eff;
+    font-size: 6rem;
+
+}   
+
+
+.hero{
+margin-left: 38rem;
+margin-top: -23rem;
+}
+.aboutimg{
+    position: absolute;
+    margin-right: 5rem;
+    margin-left: -35rem;
+    margin-top: -10rem;
+
+}
+.ideas{
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+}
+.ideas2{
+    width: 20px;
+    height: 20px;
+    border-radius: 20%;
+    margin-top: 1px;
+}
+.download{
+    position: absolute;
+    margin-right: 1rem;
+}
+
+/* ================= for every screen ================= */
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width:1024px){
+
+header{
+    padding: 10px 40px;
+}
+
+section{
+    padding: 100px 40px;
+}
+
+.hero{
+    margin-left: 0;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.aboutme{
+    flex-direction: column;
+    text-align: center;
+    gap: 3rem;
+    margin: 5rem auto;
+    margin-left: 0;
+}
+
+.aboutimg{
+    position: static;
+    margin: 0;
+}
+
+.contactcontaner{
+    position: static;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5rem;
+}
+
+.phone,
+.email{
+    position: static;
+    margin: 0;
+    gap: 10px;
+}
+
+h5,
+h6{
+    font-size: 4rem;
+}
+
+}
+
+@media (max-width:768px){
+
+header{
+    flex-direction: column;
+    padding: 15px;
+}
+
+.navigation{
+    margin-top: 10px;
+}
+
+.navigation a{
+    padding-left: 15px;
+    display: inline-block;
+    margin: 5px;
+}
+
+section{
+    padding: 90px 20px;
+}
+
+.main{
+    flex-direction: column;
+    text-align: center;
+}
+
+.main h1{
+    font-size: 2.2rem;
+}
+
+.main h2{
+    font-size: 1.2rem;
+}
+
+.hero{
+    margin-top: 2rem;
+}
+
+.cv,
+.hirme{
+    position: static;
+    margin: 10px;
+}
+
+.aboutme{
+    padding: 0 20px;
+}
+
+.texttitle,
+.contanertitle{
+    justify-content: center;
+    font-size: 1.7rem;
+}
+
+h5,
+h6{
+    font-size: 2.5rem;
+}
+
+}
+
+@media (max-width:480px){
+
+.logo{
+    font-size: 1.4rem;
+}
+
+.navigation a{
+    font-size: .9rem;
+    padding-left: 8px;
+}
+
+.main h1{
+    font-size: 1.8rem;
+}
+
+.main h2{
+    font-size: 1rem;
+}
+
+.hirme,
+.cv{
+    width: 100%;
+    text-align: center;
+}
+
+.texttitle,
+.contanertitle{
+    font-size: 1.4rem;
+}
+
+h5,
+h6{
+    font-size: 2rem;
+}
+
+}
